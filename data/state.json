@@ -381,9 +381,9 @@
    "status": "up"
   },
   "joknowsprobate.com": {
-   "reason": "SSL error (UNEXPECTED_EOF_WHILE_READING)",
-   "since": "2026-11-11T18:10:29+00:00",
-   "status": "down"
+   "reason": "OK",
+   "since": "2026-12-10T18:55:03+00:00",
+   "status": "up"
   },
   "joycecalcasola-probaterealtor.com": {
    "reason": "OK",
@@ -661,9 +661,9 @@
    "status": "up"
   },
   "probatehelpusa.com": {
-   "reason": "OK",
-   "since": "2026-11-30T14:56:15+00:00",
-   "status": "up"
+   "reason": "SSL certificate error (Hostname mismatch, certificate is not valid for 'probatehelpusa.com'.)",
+   "since": "2026-12-10T18:55:03+00:00",
+   "status": "down"
   },
   "probatehelpwithdeborah.com": {
    "reason": "OK",
