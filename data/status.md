@@ -1,6 +1,6 @@
 # UPLC site status
 
-**162 up · 9 down · 0 need a look** (of 171)
+**161 up · 9 down · 1 need a look** (of 171)
 
 ## Down
 
@@ -15,3 +15,9 @@
 | progg.com | 03 Nov 2026 17:30 | Blank page |
 | propertyinprobate.com | 16 Dec 2026 15:29 | HTTP 502 |
 | sacramentoprobate.net | 03 Nov 2026 17:30 | Domain does not resolve (DNS) |
+
+## Need a look
+
+| Site | Since (Paris) | Reason |
+|---|---|---|
+| lasvegasprobatehelp.com | 16 Dec 2026 23:18 | HTTP 403 (blocked or protected; may be a firewall) |
