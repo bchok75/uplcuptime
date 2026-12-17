@@ -873,7 +873,7 @@
    "status": "down"
   },
   "propertyinprobate.com": {
-   "reason": "HTTP 502",
+   "reason": "Timeout after 20s",
    "since": "2026-12-16T14:29:57+00:00",
    "status": "down"
   },
