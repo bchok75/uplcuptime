@@ -1,6 +1,6 @@
 # UPLC site status
 
-**161 up · 9 down · 1 need a look** (of 171)
+**162 up · 8 down · 1 need a look** (of 171)
 
 ## Down
 
@@ -14,7 +14,6 @@
 | probatesbyrobinyoung.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'probatesbyrobinyoung.com'.) |
 | progg.com | 03 Nov 2026 17:30 | Blank page |
 | sacramentoprobate.net | 03 Nov 2026 17:30 | Domain does not resolve (DNS) |
-| waprobate.info | 20 Dec 2026 23:03 | HTTP 503 |
 
 ## Need a look
 
