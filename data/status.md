@@ -1,20 +1,171 @@
 # UPLC site status
 
-**161 up · 9 down · 1 need a look** (of 171)
+**10 up · 160 down · 1 need a look** (of 171)
 
 ## Down
 
 | Site | Since (Paris) | Reason |
 |---|---|---|
+| adriannebc-probate-assistance.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| arieldgrealty.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| askstefaniwtx.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| atozprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| bestprobateinfo.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| bradmorserealestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| ca-probatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| calltoninow.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| camarilloprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| centralcoastprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| cgre-probate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| chervsellsnwaprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| chicagolandprobaterealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| cosprobatereguide.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| csellsprobateproperties.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| davedenney.info | 22 Dec 2026 00:27 | Timeout after 20s |
+| davidpolnickprobaterealestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| debbisreprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dfwprobaterealestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dkl-probate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dmv-realestateprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dmvprobateservices.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dmvprobatesolutions.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| dstaubsellsctx.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| elyonrealty.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| ericsellsprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| executorrealestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| expertprobatesales.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| floridaprobateadvisor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| floridaprobateassist.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| freeprobatebook.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| freeprobateresourceintexas.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| freeprobatetools.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| freshstartsolutionstrust.com | 22 Dec 2026 00:27 | Timeout after 20s |
 | georgiaprobatehelp.com | 03 Nov 2026 17:30 | Timeout after 20s |
-| naplesprobatehomesales.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'naplesprobatehomesales.com'.) |
+| gerhardtprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| heartofhomesprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| help4probatehomes.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| homehatchers.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| inheritedthehouse.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| joknowsprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| joycecalcasola-probaterealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| juliecunninghamprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| kteamprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| laprobatehelponline.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| laprobaterealestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| lasvegasprobateanswers.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| legacyprobaterealtyadvisors.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| longislandestatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| metrodetroitprobatesale.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| mgrprobateservices.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| michiganprobateadvisors.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| mitigateprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| mrprobateestatesales.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| naplesprobatehomesales.com | 16 Dec 2026 04:15 | Timeout after 20s |
+| new2probate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| njprobate.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| norcaltrust.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| oaklandwayneprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| palmbeachprobatehomes.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| pete-hicks.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| phxprobateexpert.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| premiumprobatesolutions.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probate-answers.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probate-fresnoca.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probate.curlyredrealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probate2prove.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateandtrust-realestate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatearizonarealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebyjackiewall.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebyjanetpalacio.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebyjim.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebykarineizidoro.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebykatjohnson.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebymarktonia.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebymartie.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebymartina.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatebyowens.com | 22 Dec 2026 00:27 | Timeout after 20s |
 | probatebyrose.com | 03 Nov 2026 17:30 | Timeout after 20s |
-| probatehelp4u.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'probatehelp4u.com'.) |
+| probatebyseta.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatecares.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateguyjeffrey.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelp.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelp.realestate | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelp4u.com | 16 Dec 2026 04:15 | Timeout after 20s |
+| probatehelpbydenise.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpbykatherine.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpfromvictorandlinda.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpnw.org | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpswfl.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpusa.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpwithdeborah.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehelpwithserena.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehomeexpert.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehomeguidance.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehomeshawaii.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatehousemn.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateinfo.org | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateliaison.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatemadeeasy.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatemadeez.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatenavigator.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatepal.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatepat.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateprola.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatepropertyprofessional.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatepropertysolution.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatepropertysupport.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probateprox.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealestatela.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealestatesandiegocounty.com | 22 Dec 2026 00:27 | Timeout after 20s |
 | probaterealestatesolutions.net | 03 Nov 2026 17:30 | Domain does not resolve (DNS) |
-| probatesbyrobinyoung.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'probatesbyrobinyoung.com'.) |
+| probaterealtoraz.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtorga.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtorhelpswfl.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtorsouthflorida.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtyguide.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtyhelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probaterealtypdx.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatesalesbydorothy.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatesbyrobinyoung.com | 16 Dec 2026 04:15 | Timeout after 20s |
+| probateserviceslasvegas.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatesolutionsca.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatesolutionslynnbartlettflrealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatestoday.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewithalla.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewithana.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewithapril.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewithbrenda.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewithceleste.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| probatewiz.com | 22 Dec 2026 00:27 | Timeout after 20s |
 | progg.com | 03 Nov 2026 17:30 | Blank page |
-| propertyinprobate.com | 21 Dec 2026 17:55 | HTTP 502 |
+| realtorginaspeck.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| realtytexasprobateservices.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| reprobatepro.com | 22 Dec 2026 00:27 | Timeout after 20s |
 | sacramentoprobate.net | 03 Nov 2026 17:30 | Domain does not resolve (DNS) |
+| sandiegoprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| sarasotaprobaterealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| savvyprobatehelp.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| sflprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| smbayareaprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| smoothprobatesales.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| socalprobatespecialist.info | 22 Dec 2026 00:27 | Timeout after 20s |
+| socaltrustandprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| southeasthomesrealty.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| southfloridaprobate.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| successprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| texasprobateproperties.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| texasprobaterealtor.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| theprobatexpert.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| thomasrpotter.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| txprobatehome.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| txprobateservices.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| vanguardrealestateadvisors.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| virginiacertifiedprobaterealestatespecialist.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| vladrealtysolutions.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| walkerprobatesupport.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| yourprobate.net | 22 Dec 2026 00:27 | Timeout after 20s |
+| yourprobatesolutions.com | 22 Dec 2026 00:27 | Timeout after 20s |
+| zenprobate.com | 22 Dec 2026 00:27 | Timeout after 20s |
 
 ## Need a look
 
