@@ -519,9 +519,9 @@
    "status": "up"
   },
   "probate239.com": {
-   "reason": "HTTP 403 (blocked or protected; may be a firewall)",
-   "since": "2026-12-21T07:15:05+00:00",
-   "status": "warn"
+   "reason": "OK",
+   "since": "2026-12-21T16:55:54+00:00",
+   "status": "up"
   },
   "probate2prove.com": {
    "reason": "OK",
@@ -874,9 +874,9 @@
    "status": "down"
   },
   "propertyinprobate.com": {
-   "reason": "OK",
-   "since": "2026-12-20T22:03:36+00:00",
-   "status": "up"
+   "reason": "HTTP 502",
+   "since": "2026-12-21T16:55:54+00:00",
+   "status": "down"
   },
   "realtorginaspeck.com": {
    "reason": "OK",
@@ -1004,9 +1004,9 @@
    "status": "up"
   },
   "waprobate.info": {
-   "reason": "HTTP 403 (blocked or protected; may be a firewall)",
-   "since": "2026-12-21T07:15:05+00:00",
-   "status": "warn"
+   "reason": "OK",
+   "since": "2026-12-21T16:55:54+00:00",
+   "status": "up"
   },
   "yourprobate.net": {
    "reason": "OK",
