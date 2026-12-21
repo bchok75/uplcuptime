@@ -1,6 +1,6 @@
 # UPLC site status
 
-**162 up · 8 down · 1 need a look** (of 171)
+**160 up · 8 down · 3 need a look** (of 171)
 
 ## Down
 
@@ -20,3 +20,5 @@
 | Site | Since (Paris) | Reason |
 |---|---|---|
 | lasvegasprobatehelp.com | 16 Dec 2026 23:18 | HTTP 403 (blocked or protected; may be a firewall) |
+| probate239.com | 21 Dec 2026 08:15 | HTTP 403 (blocked or protected; may be a firewall) |
+| waprobate.info | 21 Dec 2026 08:15 | HTTP 403 (blocked or protected; may be a firewall) |

@@ -519,9 +519,9 @@
    "status": "up"
   },
   "probate239.com": {
-   "reason": "OK",
-   "since": "2026-11-03T16:30:42+00:00",
-   "status": "up"
+   "reason": "HTTP 403 (blocked or protected; may be a firewall)",
+   "since": "2026-12-21T07:15:05+00:00",
+   "status": "warn"
   },
   "probate2prove.com": {
    "reason": "OK",
@@ -1004,9 +1004,9 @@
    "status": "up"
   },
   "waprobate.info": {
-   "reason": "OK",
-   "since": "2026-12-21T01:11:55+00:00",
-   "status": "up"
+   "reason": "HTTP 403 (blocked or protected; may be a firewall)",
+   "since": "2026-12-21T07:15:05+00:00",
+   "status": "warn"
   },
   "yourprobate.net": {
    "reason": "OK",
