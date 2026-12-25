@@ -873,9 +873,9 @@
    "status": "down"
   },
   "propertyinprobate.com": {
-   "reason": "HTTP 502",
-   "since": "2026-12-24T15:47:30+00:00",
-   "status": "down"
+   "reason": "OK",
+   "since": "2026-12-25T20:29:34+00:00",
+   "status": "up"
   },
   "realtorginaspeck.com": {
    "reason": "OK",
