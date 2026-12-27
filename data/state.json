@@ -589,7 +589,7 @@
    "status": "up"
   },
   "probatebyrose.com": {
-   "reason": "Timeout after 20s",
+   "reason": "SSL error (UNEXPECTED_EOF_WHILE_READING)",
    "since": "2026-11-03T16:30:42+00:00",
    "status": "down"
   },

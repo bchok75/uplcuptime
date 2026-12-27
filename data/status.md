@@ -8,7 +8,7 @@
 |---|---|---|
 | georgiaprobatehelp.com | 03 Nov 2026 17:30 | Timeout after 20s |
 | naplesprobatehomesales.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'naplesprobatehomesales.com'.) |
-| probatebyrose.com | 03 Nov 2026 17:30 | Timeout after 20s |
+| probatebyrose.com | 03 Nov 2026 17:30 | SSL error (UNEXPECTED_EOF_WHILE_READING) |
 | probatehelp4u.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'probatehelp4u.com'.) |
 | probaterealestatesolutions.net | 03 Nov 2026 17:30 | Domain does not resolve (DNS) |
 | probatesbyrobinyoung.com | 16 Dec 2026 04:15 | SSL certificate error (Hostname mismatch, certificate is not valid for 'probatesbyrobinyoung.com'.) |
