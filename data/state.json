@@ -874,14 +874,14 @@
    "status": "down"
   },
   "propertyinprobate.com": {
-   "reason": "OK",
-   "since": "2026-12-29T11:22:23+00:00",
-   "status": "up"
+   "reason": "HTTP 502",
+   "since": "2026-12-29T19:00:20+00:00",
+   "status": "down"
   },
   "realtorginaspeck.com": {
-   "reason": "OK",
-   "since": "2026-12-22T04:02:30+00:00",
-   "status": "up"
+   "reason": "HTTP 404",
+   "since": "2026-12-29T19:00:20+00:00",
+   "status": "down"
   },
   "realtytexasprobateservices.com": {
    "reason": "OK",
